@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8efdf">
+  <meta name="description" content="Ahmed Hussam & Salma Magdy — Save the Date, 23 May 2027.">
+  <title>Ahmed & Salma | Save the Date</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="invitation">
+    <section class="hero" id="home">
+      <div class="floral floral-top">✿ ❀ ✿</div>
+      <div class="arch">
+        <div class="arch-crown">❧</div>
+        <p class="eyebrow">SAVE THE DATE</p>
+        <h1>AHMED<br><span>&amp;</span><br>SALMA</h1>
+      </div>
+      <div class="garden-art" aria-hidden="true">
+        <div class="gazebo">♧</div><div class="peacock">🦚</div>
+        <div class="pond"></div><div class="flowers">❀ ❁ ❀ ❁ ❀</div>
+      </div>
+    </section>
+
+    <section class="section ceremony">
+      <div class="ornament">❧ ✧ ❧</div>
+      <h2>CEREMONY INFO</h2>
+      <p class="smallcaps">WE JOYFULLY ANNOUNCE<br>OUR WEDDING</p>
+      <p class="name">Ahmed Hussam</p>
+      <p class="role">GROOM</p>
+      <p class="amp">&amp;</p>
+      <p class="name">Salma Magdy</p>
+      <p class="role">BRIDE</p>
+    </section>
+
+    <section class="section reception">
+      <h2>RECEPTION INFO</h2>
+      <p class="smallcaps">THE RECEPTION WILL TAKE PLACE AT</p>
+      <div class="date-line">
+        <span>8:00 PM</span><span>SUNDAY</span>
+      </div>
+      <div class="date-block"><span class="day">23</span><span class="month">MAY<br><b>2027</b></span></div>
+      <p class="count-label">COUNTDOWN</p>
+      <div class="countdown" aria-live="polite">
+        <div><strong id="days">---</strong><small>days</small></div>
+        <div><strong id="hours">--</strong><small>hours</small></div>
+        <div><strong id="minutes">--</strong><small>min</small></div>
+        <div><strong id="seconds">--</strong><small>sec</small></div>
+      </div>
+      <div class="calendar">
+        <div class="calendar-title">May 2027</div>
+        <div class="calendar-grid" id="calendar"></div>
+      </div>
+      <a class="text-link" id="calendarLink" href="#">Add to Calendar</a>
+      <a class="pill" href="#guestbook">CONFIRM ATTENDANCE</a>
+    </section>
+
+    <section class="section venue">
+      <h2>ALAALY ALAZEM MOSQUE</h2>
+      <a class="map-preview" href="https://www.google.com/maps/search/?api=1&query=Alaaly+Alazem+Mosque" target="_blank" rel="noopener" aria-label="Open mosque location in Google Maps">
+        <div class="map-pin">♥</div><span>Open in Maps ↗</span>
+      </a>
+      <a class="directions" href="https://www.google.com/maps/search/?api=1&query=Alaaly+Alazem+Mosque" target="_blank" rel="noopener">↗ Get directions</a>
+    </section>
+
+    <section class="section guestbook" id="guestbook">
+      <div class="ornament">❧ ✧ ❧</div>
+      <h2>GUESTBOOK</h2>
+      <form id="wishForm">
+        <input id="guestName" type="text" placeholder="Enter your name*" maxlength="60" required>
+        <textarea id="guestWish" placeholder="Enter your wishes*" maxlength="500" required></textarea>
+        <button class="pill" type="submit">SEND WISHES</button>
+      </form>
+      <div id="wishes" class="wishes"><p class="empty">No wishes yet. Be the first!</p></div>
+      <p class="gift-note">Your presence would be the greatest gift we could receive!</p>
+      <p class="brand">♡ chungdoi.com</p>
+    </section>
+    <footer><span>❀</span><p>AHMED &amp; SALMA</p><span>❀</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+*{box-sizing:border-box}
+:root{--paper:#f8efdf;--ink:#704047;--gold:#b99a5c;--muted:#8c7966}
+html{scroll-behavior:smooth}
+body{margin:0;background:#eee3d1;color:var(--ink);font-family:"Cormorant Garamond",Georgia,serif}
+.invitation{width:min(100%,560px);margin:0 auto;background:var(--paper);overflow:hidden;box-shadow:0 0 35px #6d514522;text-align:center}
+.hero{min-height:680px;position:relative;overflow:hidden;padding:50px 22px 0;background:radial-gradient(ellipse at 50% 45%,#fff9ec 0,#f8efdf 58%,#eee0c9 100%)}
+.hero:before,.hero:after{content:"✿ ❀ ✿ ❁ ❀";position:absolute;top:5px;color:#b66d72;font-size:24px;letter-spacing:5px;opacity:.72}
+.hero:before{left:-18px;transform:rotate(-35deg)}.hero:after{right:-18px;transform:rotate(35deg)}
+.floral{color:#b66d72;font-size:24px;letter-spacing:8px;opacity:.65}
+.arch{position:relative;z-index:2;width:min(88%,390px);height:350px;margin:12px auto 0;padding:64px 20px 0;border:2px solid #c8ad77;border-bottom:0;border-radius:48% 48% 0 0/30% 30% 0 0}
+.arch:before{content:"";position:absolute;inset:12px 12px 0;border:1px solid #d7c18f;border-bottom:0;border-radius:48% 48% 0 0/30% 30% 0 0;pointer-events:none}
+.arch-crown{position:absolute;top:-19px;left:0;right:0;color:var(--gold);font-size:43px}
+.eyebrow{font-size:11px;letter-spacing:2px;color:#9a876b;margin:6px 0 25px}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:400;font-size:clamp(30px,8vw,43px);line-height:1.15;margin:0;color:#75434a}
+h1 span{font-size:.8em;font-style:italic}
+.garden-art{height:285px;position:absolute;bottom:0;left:0;right:0;background:linear-gradient(180deg,transparent 0 18%,#d9e1d0aa 48%,#b6c6b2 49%,#9eafa2 100%);overflow:hidden}
+.garden-art:before{content:"";position:absolute;left:-8%;right:-8%;bottom:88px;height:105px;background:linear-gradient(180deg,#e9dfc8,#9fb4a6);border-radius:50% 50% 0 0}
+.pond{position:absolute;bottom:0;left:0;right:0;height:98px;background:repeating-linear-gradient(0deg,#9eb7b0 0 2px,#d0d8c4 3px 6px)}
+.gazebo{position:absolute;right:4%;top:5px;font-size:135px;color:#c1a46f;text-shadow:0 2px 2px #fff8}
+.peacock{position:absolute;z-index:2;right:8%;bottom:65px;font-size:82px}
+.flowers{position:absolute;z-index:3;bottom:12px;left:5%;font-size:29px;color:#c77b84;text-shadow:25px -18px #e8c1b2,55px 0 #e8c1b2}
+.section{padding:45px 30px 35px;position:relative;background:linear-gradient(135deg,#fbf4e7,#f7eddd 65%,#f2e7d5)}
+h2{font-family:"Playfair Display",Georgia,serif;font-size:20px;letter-spacing:1.1px;margin:0 0 24px;color:#783e47}
+.ornament{color:var(--gold);font-size:25px;margin-bottom:22px}
+.smallcaps{font-size:13px;line-height:1.5;letter-spacing:.6px;color:#8d7968}
+.name{font-size:34px;margin:28px 0 2px;color:#83525a}
+.role{font-size:10px;letter-spacing:1.8px;color:#9b8a70;margin:0}
+.amp{font-size:28px;margin:5px}
+.reception{padding-top:45px}
+.reception h2{margin-bottom:23px}
+.date-line{display:flex;justify-content:center;gap:42px;font-size:13px;margin-top:22px}
+.date-block{display:flex;justify-content:center;align-items:center;gap:12px;margin:4px 0 16px}
+.day{font-size:65px;line-height:1;color:#7a444c}
+.month{border-left:1px solid #bba47b;padding-left:12px;text-align:left;font-size:16px;line-height:1.1}
+.month b{font-size:13px;font-weight:400}
+.count-label{font-size:12px;letter-spacing:1px;margin:18px 0 7px}
+.countdown{display:flex;justify-content:center;gap:15px;margin-bottom:23px}
+.countdown div{min-width:54px}.countdown strong{display:block;font-size:21px;font-weight:500}.countdown small{font-size:11px;color:#9b8973}
+.calendar{width:min(100%,330px);margin:0 auto 10px;border:1px solid #c4a66e;border-radius:18px;padding:12px 15px 15px;position:relative}
+.calendar:before{content:"❧";position:absolute;top:-17px;left:0;right:0;color:#b99a5c;font-size:24px}
+.calendar-title{font-size:16px;border-bottom:1px solid #d1bd91;padding:5px 0 9px;margin-bottom:8px}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;font-size:12px}
+.calendar-grid span{padding:5px 0}.calendar-grid .weekday{font-size:10px;color:#9a866c}.calendar-grid .wedding-day{border:1px solid #9a4d58;border-radius:50%;font-weight:700;color:#843f49}
+.text-link{display:block;color:#7d4b51;font-size:13px;margin:13px auto 22px;text-decoration:underline}
+.pill{display:inline-block;border:0;border-radius:24px;background:#843f49;color:#fff8eb;padding:12px 27px;font-family:inherit;font-size:12px;letter-spacing:.8px;text-decoration:none;cursor:pointer}
+.venue{padding-top:40px}
+.venue h2{font-size:19px;margin-bottom:23px}
+.map-preview{height:205px;max-width:340px;margin:0 auto;display:flex;align-items:flex-start;justify-content:flex-start;padding:10px;background:linear-gradient(135deg,#d9e4d9,#f1e8d6 45%,#c6d8d5);border:5px solid #fff;box-shadow:0 2px 8px #7d654522;position:relative;text-decoration:none;color:#41616b;font:12px Arial,sans-serif}
+.map-preview:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(25deg,transparent 0 32px,#fff9 33px 36px),repeating-linear-gradient(110deg,transparent 0 48px,#9bb9b0aa 49px 52px)}
+.map-preview span{position:relative;background:#fff;padding:6px 9px;border-radius:3px}
+.map-pin{position:absolute;z-index:1;top:48%;left:50%;background:#a54b54;color:white;border-radius:50% 50% 50% 0;transform:rotate(-45deg);padding:9px}
+.map-pin:first-letter{transform:rotate(45deg)}
+.directions{display:inline-block;margin-top:13px;color:#536c54;text-decoration:none;font-size:15px}
+.guestbook{padding-top:42px;padding-bottom:50px}
+.guestbook h2{margin-bottom:20px}
+form{max-width:340px;margin:auto;display:flex;flex-direction:column;gap:9px}
+input,textarea{width:100%;border:1px solid #9c7770;border-radius:5px;background:#fff8eeaa;padding:12px 13px;font-family:inherit;font-size:14px;color:#6e454a;outline:none}
+textarea{height:95px;resize:vertical}
+form .pill{align-self:flex-end;margin-top:3px}
+.wishes{max-width:340px;margin:20px auto 0;text-align:left}
+.empty{text-align:center;color:#9b8979;font-size:12px}
+.wish{border-top:1px solid #d8c7aa;padding:10px 0}.wish b{font-size:15px}.wish p{margin:3px 0;font-size:14px}
+.gift-note{font-size:12px;color:#8c7869;margin:36px 0 18px}
+.brand{font-size:12px;color:#a48c7d}
+footer{height:130px;background:linear-gradient(180deg,#e7e4d3,#aab9a8);display:flex;align-items:flex-end;justify-content:center;gap:20px;padding-bottom:24px;color:#fff;font-size:12px;letter-spacing:2px}
+footer span{font-size:22px}
+@media(min-width:560px){.hero{min-height:760px}.garden-art{height:330px}.section{padding-left:50px;padding-right:50px}}
